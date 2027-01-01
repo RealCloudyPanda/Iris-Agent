@@ -43,7 +43,7 @@ Every agent gets its own character, chosen per agent and stable across launches:
 
 A one-minute walkthrough (welcome screen, characters, asking about a build error in another window, the streamed answer, and the conversation in the full app):
 
-https://github.com/RealCloudyPanda/mausbot-companion/raw/companion/docs/media/iris-agent-demo.mp4
+https://github.com/RealCloudyPanda/Iris-Agent/raw/main/docs/media/iris-agent-demo.mp4
 
 ## Features
 
@@ -60,7 +60,7 @@ https://github.com/RealCloudyPanda/mausbot-companion/raw/companion/docs/media/ir
 Requirements: macOS (primary target), Node.js 24, pnpm via Corepack, and at least one supported provider CLI signed in with your own account (the demo uses the Codex CLI signed in with ChatGPT).
 
 ```bash
-git clone https://github.com/RealCloudyPanda/mausbot-companion.git iris-agent
+git clone https://github.com/RealCloudyPanda/Iris-Agent.git iris-agent
 cd iris-agent
 corepack pnpm install --frozen-lockfile
 ```
@@ -101,7 +101,7 @@ Iris Agent is local-first, which is not the same as offline. When you send a scr
 |---|---|
 | Processes | Electron main process (all privileged work), a sandboxed Ask panel renderer with a narrow preload API, the local agent server, provider CLI subprocesses, and a native macOS helper |
 | Security | The server's owner capability is attached below page JavaScript and never reaches the panel; IPC handlers reject other senders and validate input |
-| Tests | 2,239 Electron unit tests and the project's Vitest suites; CI on macOS, Ubuntu and Windows via `.github/workflows/ask-panel-ci.yml` |
+| Tests | 2,239 Electron unit tests and the project's Vitest suites; CI on Ubuntu and Windows via `.github/workflows/ask-panel-ci.yml` |
 | Docs | [Architecture](docs/ask-panel/ARCHITECTURE.md) · [Protocols & APIs](docs/ask-panel/PROTOCOLS_AND_APIS.md) · [Decisions](docs/ask-panel/DECISIONS.md) · [CI/CD](docs/ask-panel/CI_CD.md) · [Repository map](docs/ask-panel/REPO_MAP.md) |
 
 ## Known limitations

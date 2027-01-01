@@ -22,7 +22,7 @@ now; "pending" means not run yet.
 | 12 | Sleep/wake, displays, network loss | none | manual checklist | **pending** |
 | 13 | Idle CPU/RAM vs stock | `scripts/bench-ask-idle.node-test.mjs` (stats only) | method below | **pending** (no baseline yet) |
 | 14 | No credentials or full screenshots in CI logs or demo artifacts | CI has no secrets (`.github/workflows/ask-panel-ci.yml`) | review recording before sharing | config verified; artifacts **pending** |
-| 15 | macOS claims tested on macOS | CI `checks` job runs on `macos-latest` (units only) | every manual row above, on this Mac | **pending** |
+| 15 | macOS claims tested on macOS | none: CI runs on Ubuntu and Windows | every manual row above, on this Mac | **pending** |
 
 ## Commands
 
