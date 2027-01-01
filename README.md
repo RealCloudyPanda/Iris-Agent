@@ -101,7 +101,7 @@ Iris Agent is local-first, which is not the same as offline. When you send a scr
 |---|---|
 | Processes | Electron main process (all privileged work), a sandboxed Ask panel renderer with a narrow preload API, the local agent server, provider CLI subprocesses, and a native macOS helper |
 | Security | The server's owner capability is attached below page JavaScript and never reaches the panel; IPC handlers reject other senders and validate input |
-| Tests | 2,239 Electron unit tests and the project's Vitest suites; CI on macOS, Ubuntu and Windows via `.github/workflows/ask-panel-ci.yml` |
+| Tests | 2,239 Electron unit tests and the project's Vitest suites; CI on Ubuntu and Windows via `.github/workflows/ask-panel-ci.yml` |
 | Docs | [Architecture](docs/ask-panel/ARCHITECTURE.md) · [Protocols & APIs](docs/ask-panel/PROTOCOLS_AND_APIS.md) · [Decisions](docs/ask-panel/DECISIONS.md) · [CI/CD](docs/ask-panel/CI_CD.md) · [Repository map](docs/ask-panel/REPO_MAP.md) |
 
 ## Known limitations
