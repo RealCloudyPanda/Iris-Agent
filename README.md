@@ -43,7 +43,7 @@ Every agent gets its own character, chosen per agent and stable across launches:
 
 A one-minute walkthrough (welcome screen, characters, asking about a build error in another window, the streamed answer, and the conversation in the full app):
 
-https://github.com/RealCloudyPanda/mausbot-companion/raw/companion/docs/media/iris-agent-demo.mp4
+https://github.com/RealCloudyPanda/Iris-Agent/raw/main/docs/media/iris-agent-demo.mp4
 
 ## Features
 
