@@ -60,7 +60,7 @@ https://github.com/RealCloudyPanda/Iris-Agent/raw/main/docs/media/iris-agent-dem
 Requirements: macOS (primary target), Node.js 24, pnpm via Corepack, and at least one supported provider CLI signed in with your own account (the demo uses the Codex CLI signed in with ChatGPT).
 
 ```bash
-git clone https://github.com/RealCloudyPanda/mausbot-companion.git iris-agent
+git clone https://github.com/RealCloudyPanda/Iris-Agent.git iris-agent
 cd iris-agent
 corepack pnpm install --frozen-lockfile
 ```
