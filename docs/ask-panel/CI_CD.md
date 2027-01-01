@@ -8,7 +8,7 @@ provider calls. Actions are pinned by commit SHA; checkout uses `persist-credent
 
 | Job | Runner | Steps |
 |---|---|---|
-| `checks` | `macos-latest`, 45 min | full-history checkout; Node 24; `corepack enable`; pnpm cache; `pnpm install --frozen-lockfile`; invisible-character test and diff check against the PR base; `pnpm lint`; `pnpm typecheck`; `pnpm test:electron`; focused Vitest: `server/turn-images server/drivers/codex-images server/routes/threads server/attachments server/request-auth` |
+| `checks` | `ubuntu-latest`, 45 min | full-history checkout; Node 24; `corepack enable`; pnpm cache; `pnpm install --frozen-lockfile`; invisible-character test and diff check against the PR base; `pnpm lint`; `pnpm typecheck`; `pnpm test:electron`; focused Vitest: `server/turn-images server/drivers/codex-images server/routes/threads server/attachments server/request-auth` |
 | `cross-platform` | matrix `ubuntu-latest`, `windows-latest`, 45 min, `fail-fast: false` | install, lint, typecheck, `node --test "electron/ask-*.node-test.mjs" electron/dev-isolation.node-test.mjs` |
 
 There is no CD: nothing is packaged, signed, notarized or released by CI.
