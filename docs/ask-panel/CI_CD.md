@@ -21,6 +21,5 @@ There is no CD: nothing is packaged, signed, notarized or released by CI.
 - Packaged-build auth and renderer isolation from the server (needs a packaged build, not built).
 - Idle CPU/RAM budget (D37; `scripts/bench-ask-idle.mjs` runs on a real machine).
 - Sleep/wake, display changes, network loss.
-- That the workflow passes on GitHub at all: it has not yet run there (D44).
 - `scripts/bench-ask-idle.node-test.mjs` and `server/host/delete-leftovers*.test.ts` are not in the workflow's
   focused lists; `pnpm test:electron` covers only `electron/*.node-test.mjs`.
